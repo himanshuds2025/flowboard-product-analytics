@@ -80,7 +80,7 @@ The separation between staging, intermediate, and marts keeps source cleanup, re
 
 The dbt project also includes data tests to validate model assumptions and data quality.
 
-[image](https://github.com/himanshuds2025/flowboard-product-analytics/blob/f55d3d7f1e3fc1f5fa3273fd47678514c534729a/DAG%20Visualisation.png****)
+![image](https://github.com/himanshuds2025/flowboard-product-analytics/blob/f55d3d7f1e3fc1f5fa3273fd47678514c534729a/DAG%20Visualisation.png****)
 
 ## 6. Analytical Approach
 
