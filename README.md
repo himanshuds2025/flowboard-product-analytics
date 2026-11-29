@@ -2,6 +2,23 @@
 
 An end-to-end product analytics project investigating user activation, engagement, retention, conversion, and experimentation for a fictional B2B SaaS collaboration platform.
 
+## ## Visualizations
+
+| D7 Activation Rate by Acquisition Channel | Time to Activation Distribution | D1, D7 & D30 Retention by Cohort | Funnel Conversion by Acquisition Channel |
+|:---:|:---:|:---:|:---:|
+| ![D7 Activation Rate](/images/d7_activation_rate_by_acquisition_channel.png) | ![Time to Activation](/images/time_to_activation_distribution.png) | ![Retention by Cohort](/images/d1_d7_d30_retention_by_signup_cohort_and_activation_status.png) | ![Funnel Conversion](/images/funnel_conversion_by_acquisition_channel.png) |
+
+| D7 Activation by Company Size | D7 Activation by User Role | D7 Activation by Device Type | D7 Activation by Industry |
+|:---:|:---:|:---:|:---:|
+| ![Company Size](/images/d7_activation_by_company_size.png) | ![User Role](/images/d7_activation_by_user_role.png) | ![Device Type](/images/d7_activation_by_device_type.png) | ![Industry](/images/d7_activation_by_industry.png) |
+
+| D30 Retention by Signup Cohort | Weekly Task-Completing Users | Weekly Task-Completing Users by Acquisition Channel | New vs Existing Weekly Task-Completing Users |
+|:---:|:---:|:---:|:---:|
+| ![D30 Retention](/images/d30_retention_by_signup_cohort_and_activation_status.png) | ![Weekly Active Users](/images/weekly_task_completing_users.png) | ![Weekly Users by Channel](/images/weekly_task_completing_users_by_acquisition_channel.png) | ![New vs Existing Users](/images/new_vs_existing_weekly_task_completing_users.png) |
+
+| Overall Product Conversion Funnel | D7 Activation by Acquisition Channel and Company Size |
+|:---:|:---:|
+| ![Product Conversion Funnel](/images/overall_product_conversion_funnel.png) | ![Activation by Channel and Company Size](/images/d7_activation_by_acquisition_channel_and_company_size.png) |
 ## 1. Business Context
 
 Flowboard is a fictional SaaS collaboration platform designed around workspaces, projects, tasks, and team collaboration.
