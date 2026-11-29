@@ -137,7 +137,7 @@ The funnel tracks progression from signup completion to project creation and tas
 
 It identifies conversion rates and the largest user drop-off between consecutive stages.
 
-### North Star Metric
+### [North Star Metric](/dbt/models/marts/mart_weekly_task_completing_users.sql)
 
 Weekly Task-Completing Users (WTCU) is used as the product's North Star metric.
 
