@@ -24,7 +24,7 @@ The analysis addresses five main questions:
 
 A further objective is to establish a consistent product health metric that can be monitored over time.
 
-## 3. Dataset
+## 3. [Dataset](/dataset_generator)
 
 The project uses a synthetic B2B SaaS dataset containing five connected tables.
 
