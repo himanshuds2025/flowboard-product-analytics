@@ -6,19 +6,19 @@ An end-to-end product analytics project investigating user activation, engagemen
 
 | D7 Activation Rate by Acquisition Channel | Time-to-Activation Distribution | D1, D7 & D30 Retention by Cohort | Funnel Conversion by Acquisition Channel |
 |:---:|:---:|:---:|:---:|
-| ![D7 Activation](/images/d7_activation_rate_by_acquisition_channel.png) | ![Time to Activation](/images/time_to_activation_distribution.png) | ![Retention](/images/d1_d7_d30_retention_by_signup_cohort_and_activation_status.png) | ![Funnel Conversion](/images/funnel_conversion_by_acquisition_channel.png) |
+| ![D7 Activation](/images/01_d7_activation_rate_by_acquisition_channel.png) | ![Time to Activation](/images/02_time_to_activation_distribution.png) | ![Retention](/images/03_d1_d7_d30_retention_by_signup_cohort_and_activation_status.png) | ![Funnel Conversion](/images/04_funnel_conversion_by_acquisition_channel.png) |
 
 | D7 Activation by Company Size | D7 Activation by User Role | D7 Activation by Device Type | D7 Activation by Industry |
 |:---:|:---:|:---:|:---:|
-| ![Company Size](/images/d7_activation_by_company_size.png) | ![User Role](/images/d7_activation_by_user_role.png) | ![Device Type](/images/d7_activation_by_device_type.png) | ![Industry](/images/d7_activation_by_industry.png) |
+| ![Company Size](/images/05_d7_activation_by_company_size.png) | ![User Role](/images/06_d7_activation_by_user_role.png) | ![Device Type](/images/07_d7_activation_by_device_type.png) | ![Industry](/images/08_d7_activation_by_industry.png) |
 
-| D30 Retention by Signup Cohort and Activation Status | Weekly Task-Completing Users | Weekly Task-Completing Users by Acquisition Channel | New vs Existing Weekly Task-Completing Users |
+| D30 Retention by Signup Cohort | Weekly Task-Completing Users | Weekly Task-Completing Users by Acquisition Channel | New vs Existing Weekly Task-Completing Users |
 |:---:|:---:|:---:|:---:|
-| ![D30 Retention](/images/d30_retention_by_signup_cohort_and_activation_status.png) | ![Weekly Users](/images/weekly_task_completing_users.png) | ![Weekly Users by Channel](/images/weekly_task_completing_users_by_acquisition_channel.png) | ![New vs Existing](/images/new_vs_existing_weekly_task_completing_users.png) |
+| ![D30 Retention](/images/09_d30_retention_by_signup_cohort_and_activation_status.png) | ![Weekly Users](/images/10_weekly_task_completing_users.png) | ![Weekly Users by Channel](/images/11_weekly_task_completing_users_by_acquisition_channel.png) | ![New vs Existing](/images/12_new_vs_existing_weekly_task_completing_users.png) |
 
 | Overall Product Conversion Funnel | D7 Activation by Acquisition Channel and Company Size |
 |:---:|:---:|
-| ![Conversion Funnel](/images/overall_product_conversion_funnel.png) | ![Channel and Company Size](/images/d7_activation_by_acquisition_channel_and_company_size.png) |
+| ![Conversion Funnel](/images/13_overall_product_conversion_funnel.png) | ![Channel and Company Size](/images/14_d7_activation_by_acquisition_channel_and_company_size.png) |
 
 ## 1. Business Context
 
