@@ -125,13 +125,13 @@ Activated and non-activated users are compared across:
 
 This helps determine whether reaching the activation milestone is associated with differences in subsequent product usage.
 
-### Retention Analysis
+### [Retention Analysis](/dbt/models/marts/mart_retention.sql)
 
 Retention is evaluated at D1, D7, and D30.
 
 The analysis compares activated and non-activated user groups using eligible cohorts for each retention horizon.
 
-### Funnel Analysis
+### [Funnel Analysis](/dbt/models/marts/mart_funnel.sql)
 
 The funnel tracks progression from signup completion to project creation and task creation.
 
