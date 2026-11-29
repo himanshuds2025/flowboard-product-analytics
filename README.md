@@ -102,7 +102,7 @@ The dbt project also includes data tests to validate model assumptions and data 
 
 ## 6. Analytical Approach
 
-### Activation Analysis
+### [Activation Analysis](/dbt/models/marts/mart_activation.sql)
 
 Activation is defined as completing at least one task within seven days of signup.
 
@@ -114,7 +114,7 @@ The analysis examines:
 - Activation by company size, role, device type, and industry
 - Statistical association between user attributes and activation
 
-### Engagement Analysis
+### [Engagement Analysis](/dbt/models/marts/mart_user_metrics.sql)
 
 Activated and non-activated users are compared across:
 
