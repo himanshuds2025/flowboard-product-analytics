@@ -145,7 +145,7 @@ It measures distinct users who complete at least one task during a calendar week
 
 This metric focuses on actual product usage rather than signups or passive activity.
 
-### A/B Experiment Evaluation
+### [A/B Experiment Evaluation](/dbt/models/marts/mart_experiment_impact.sql)
 
 Two product experiments are evaluated:
 
