@@ -57,7 +57,7 @@ The tables are connected through user, session, workspace, and experiment identi
 
 The project uses a layered dbt modelling structure.
 
-### Staging
+### [Staging](/dbt/models/staging)
 
 Raw source tables are standardized into staging models. This layer handles column selection, timestamp casting, and basic data preparation.
 
