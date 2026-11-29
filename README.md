@@ -61,11 +61,11 @@ The project uses a layered dbt modelling structure.
 
 Raw source tables are standardized into staging models. This layer handles column selection, timestamp casting, and basic data preparation.
 
-### Intermediate
+### [Intermediate](/dbt/models/intermediate)
 
 Reusable behavioural logic is developed in intermediate models. This includes user activation, funnel progression, daily activity, session metrics, and experiment assignments.
 
-### Marts
+### [Marts](/dbt/models/marts)
 
 Final analytical models are built for specific business questions:
 
