@@ -2,7 +2,7 @@
 
 An end-to-end product analytics project investigating user activation, engagement, retention, conversion, and experimentation for a fictional B2B SaaS collaboration platform.
 
-## Visualizations
+## Images
 
 | D7 Activation Rate by Acquisition Channel | Time-to-Activation Distribution | D1, D7 & D30 Retention by Cohort | Funnel Conversion by Acquisition Channel |
 |:---:|:---:|:---:|:---:|
